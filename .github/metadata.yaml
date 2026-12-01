@@ -1,0 +1,10 @@
+# .github/metadata.yaml
+description: "WHATWG authority root namespace for the Swift Institute."
+topics:
+  - standards
+  - whatwg
+  - web-standards
+homepage: "https://rule.codes"
+readme:
+  family: E
+layer: standards
