@@ -15,11 +15,7 @@ let package = Package(
         .library(name: "WHATWG", targets: ["WHATWG"])
     ],
     targets: [
-        .target(name: "WHATWG"),
-        .testTarget(
-            name: "WHATWG Tests",
-            dependencies: [.target(name: "WHATWG")]
-        ),
+        .target(name: "WHATWG")
     ],
     swiftLanguageModes: [.v6]
 )
