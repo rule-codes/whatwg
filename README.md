@@ -1,3 +1,30 @@
 # whatwg
 
-Use this package when you are writing Swift code for a WHATWG living standard and want a shared root to hang its types on. It declares one empty namespace, `WHATWG`, that other packages extend. If you want an implementation of a standard, use the package for it, such as whatwg-url, whatwg-encoding or whatwg-html.
+Use this package when you are writing Swift code for a WHATWG living standard and want a shared root to hang its types on.
+
+Class: standard.
+
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+
+## Install
+
+- `.package(url: "https://github.com/rule-codes/whatwg", branch: "main")`
+- `.product(name: "WHATWG", package: "whatwg")`
+
+## Products
+
+- `WHATWG` (library)
+
+## Platforms
+
+- macOS 27
+- iOS 27
+- tvOS 27
+- watchOS 27
+- visionOS 27
+
+## Interface
+
+### WHATWG
+
+- `WHATWG` (enum)
