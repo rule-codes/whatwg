@@ -1,4 +1,4 @@
-# whatwg
+# whatwg-publications
 
 Use this package when you are writing Swift code for a WHATWG living standard and want a shared root to hang its types on.
 
@@ -8,8 +8,8 @@ Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence),
 
 ## Install
 
-- `.package(url: "https://github.com/rule-codes/whatwg", branch: "main")`
-- `.product(name: "WHATWG", package: "whatwg")`
+- `.package(url: "https://github.com/rule-codes/whatwg-publications", branch: "main")`
+- `.product(name: "WHATWG", package: "whatwg-publications")`
 
 ## Products
 
